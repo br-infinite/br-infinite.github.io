@@ -194,8 +194,10 @@
         var box = createEl('div', 'album-photo-box');
         var img = document.createElement('img');
         img.src = './assets/img_004.jpg';
-        img.width = 2000;
-        img.height = 1125;
+        img.width = 960;
+        img.height = 540;
+        img.loading = 'lazy';
+        img.decoding = 'async';
         img.className = 'level-photo';
         img.alt = t('home.photoAlt');
         box.appendChild(img);
