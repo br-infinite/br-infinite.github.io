@@ -57,7 +57,7 @@
   },
   "guestbook": {
     "heading": "Guestbook · 1999",
-    "intro": "Invited visitors only. Entries are stored locally in the order they arrived.",
+    "intro": "Invited visitors only. Entries are listed in order of arrival.",
     "entry1Author": "Visitor #000003",
     "entry1Date": "1999-06-19 21:08",
     "entry1Body": "The lights never seem to turn off, and the carpet is always damp. Does anyone know which way the exit is?",

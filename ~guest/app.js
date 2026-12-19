@@ -23,6 +23,7 @@
   };
 
   var applyState = 'initial'; // 'initial' | 'submitting' | 'received'
+  var sessionEntries = [];
   var lastFeedbackKey = '';
   var lastFeedbackError = false;
   var bootLogged = false;
@@ -209,23 +210,6 @@
     }
   }
 
-  function loadUserEntries() {
-    var raw = safeGet(GUESTBOOK_KEY);
-    if (!raw) {
-      return [];
-    }
-    try {
-      var parsed = JSON.parse(raw);
-      return Array.isArray(parsed) ? parsed : [];
-    } catch (_) {
-      return [];
-    }
-  }
-
-  function saveUserEntries(entries) {
-    safeSet(GUESTBOOK_KEY, JSON.stringify(entries.slice(0, 20)));
-  }
-
   function formatNow() {
     var d = new Date();
     function pad(n) { return n < 10 ? '0' + n : String(n); }
@@ -244,9 +228,8 @@
     }
     guestbookEntriesEl.innerHTML = '';
 
-    var userEntries = loadUserEntries();
-    for (var u = 0; u < userEntries.length; u += 1) {
-      var ue = userEntries[u];
+    for (var u = 0; u < sessionEntries.length; u += 1) {
+      var ue = sessionEntries[u];
       var uCard = createEl('article', 'gb-entry is-user');
       var uHead = createEl('div', 'gb-entry-head');
       uHead.appendChild(createEl('span', 'gb-entry-author', ue.author || t('guestbook.defaultVisitorName')));
@@ -294,13 +277,14 @@
       ? gbNameInput.value.trim()
       : t('guestbook.defaultVisitorName');
 
-    var entries = loadUserEntries();
-    entries.unshift({
+    sessionEntries.unshift({
       author: author,
       date: formatNow(),
       body: body
     });
-    saveUserEntries(entries);
+    if (sessionEntries.length > 20) {
+      sessionEntries.length = 20;
+    }
 
     if (gbMessageInput) {
       gbMessageInput.value = '';
@@ -347,6 +331,7 @@
     renderGuestbook();
   }
 
+  safeRemove(GUESTBOOK_KEY);
   applyState = parseQueryFlags() ? 'received' : 'initial';
   applyRoute();
 
