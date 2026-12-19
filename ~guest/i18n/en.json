@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "title": "The Backrooms - Welcome (1999)",
+    "description": "Welcome to the Backrooms. This invitation is for the current visitor only."
+  },
+  "lang": {
+    "groupLabel": "Language",
+    "zhHans": "简",
+    "zhHant": "繁",
+    "en": "EN"
+  },
+  "banner": {
+    "title": "The Backrooms",
+    "subtitle": "W E L C O M E  •  1 9 9 9"
+  },
+  "nav": {
+    "label": "Site navigation",
+    "home": "Home",
+    "album": "Corridor Album",
+    "guestbook": "Guestbook"
+  },
+  "home": {
+    "photoAlt": "Level 0 damp yellow corridor, wooden table, and white ceramic jar",
+    "photoCaption": "[  LEVEL 0   /   IMG_004.JPG  ]",
+    "headlineLine1": "Want to escape the noise",
+    "headlineLine2": "of real life?",
+    "cta": "Come join the Backrooms!",
+    "buttonInitial": "Apply to Join the Backrooms",
+    "buttonSubmitting": "Registering visitor...",
+    "buttonReceived": "✓ Application Received",
+    "appliedNote": "Entry #000041 logged. Keep this page open and do not stare at flickering bulbs.",
+    "counterPrefix": "You are visitor #",
+    "counterSuffix": "",
+    "disclaimer": "This invitation is for the current visitor only.",
+    "badge": "BEST VIEWED AT 800 × 600"
+  },
+  "album": {
+    "heading": "Corridor Album · ARCHIVE",
+    "intro": "Images recovered automatically by the relay node since 1999. Several sectors are unreadable.",
+    "statusArchived": "STATUS: ARCHIVED",
+    "statusCorrupted": "STATUS: CORRUPTED",
+    "img004Title": "IMG_004.JPG",
+    "img004Meta": "1999-10-14 03:12 · Level 0 · 38 KB",
+    "img004Note": "Fluorescent lamps hum steadily near 60Hz. A white jar sits on the corner table; during the last check it seemed closer to the stairs.",
+    "img003Title": "IMG_003.JPG",
+    "img003Meta": "1999-09-28 22:47 · Level 0 · -- KB",
+    "img003Error": "[ FILE CORRUPTED / SECTOR LOST ]",
+    "img003Note": "Checksum mismatch. Only pale yellow wallpaper noise and a strip of damp carpet survived.",
+    "img002Title": "IMG_002.JPG",
+    "img002Meta": "1999-08-11 04:05 · Level ? · -- KB",
+    "img002Error": "[ SIGNAL LOST / ACCESS DENIED ]",
+    "img002Note": "The photographer claimed to walk straight for ten minutes, yet three identical corners appear in the roll.",
+    "img001Title": "IMG_001.JPG",
+    "img001Meta": "1999-06-03 00:00 · Level 0 · 0 KB",
+    "img001Error": "[ EMPTY FILE / MISSING INDEX ]",
+    "img001Note": "The earliest record was overwritten by the host. If you spot yourself from behind, close the browser immediately."
+  },
+  "guestbook": {
+    "heading": "Guestbook · 1999",
+    "intro": "Invited visitors only. Entries are stored locally in the order they arrived.",
+    "entry1Author": "Visitor #000003",
+    "entry1Date": "1999-06-19 21:08",
+    "entry1Body": "The lights never seem to turn off, and the carpet is always damp. Does anyone know which way the exit is?",
+    "entry2Author": "Visitor #000017",
+    "entry2Date": "1999-08-04 02:33",
+    "entry2Body": "Ignore the tapping inside the wall. I counted—three knocks every forty-seven seconds.",
+    "entry3Author": "Visitor #000029",
+    "entry3Date": "1999-10-14 03:15",
+    "entry3Body": "Found the wooden table and white jar by the corner. It is empty, yet still warm to the touch.",
+    "entry4Author": "Visitor #000040",
+    "entry4Date": "1999-12-19 22:41",
+    "entry4Body": "How do I sign out of this page? I hit Back several times and the URL is still /~guest/ .",
+    "formTitle": "Sign the Guestbook",
+    "nameLabel": "Name:",
+    "namePlaceholder": "Visitor #000041",
+    "messageLabel": "Message:",
+    "messagePlaceholder": "Describe your current corridor or what you saw...",
+    "submitButton": "Post Entry",
+    "emptyError": "Please enter a message before posting.",
+    "submitSuccess": "✓ Entry logged in guestbook (Visitor #000041).",
+    "defaultVisitorName": "Visitor #000041"
+  },
+  "console": {
+    "boot": "[transit.archive] HTTP 200 OK — Level 0 invitation active for visitor #000041."
+  }
+}

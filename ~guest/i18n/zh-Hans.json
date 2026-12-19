@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "title": "The Backrooms - 欢迎来到后室 (1999)",
+    "description": "欢迎来到后室。此邀请仅供当前访客使用。"
+  },
+  "lang": {
+    "groupLabel": "语言切换",
+    "zhHans": "简",
+    "zhHant": "繁",
+    "en": "EN"
+  },
+  "banner": {
+    "title": "The Backrooms",
+    "subtitle": "W E L C O M E  •  1 9 9 9"
+  },
+  "nav": {
+    "label": "站点导航",
+    "home": "本站首页",
+    "album": "走廊相册",
+    "guestbook": "访客留言"
+  },
+  "home": {
+    "photoAlt": "Level 0 黄色潮湿走廊、木桌与白瓷罐",
+    "photoCaption": "[  LEVEL 0   /   IMG_004.JPG  ]",
+    "headlineLine1": "想逃离现实生活的",
+    "headlineLine2": "喧嚣吗？",
+    "cta": "快来加入后室吧！",
+    "buttonInitial": "申请加入后室",
+    "buttonSubmitting": "正在登记访客信息...",
+    "buttonReceived": "✓ 已收到您的申请",
+    "appliedNote": "编号 #000041 已写入归档。请保持页面开启，切勿直视闪烁的灯管。",
+    "counterPrefix": "您是本站第",
+    "counterSuffix": "位访客",
+    "disclaimer": "此邀请仅供当前访客使用。",
+    "badge": "BEST VIEWED AT 800 × 600"
+  },
+  "album": {
+    "heading": "走廊相册 · ARCHIVE",
+    "intro": "以下影像自 1999 年起由临时中继节点自动回收，部分扇区已无法读取。",
+    "statusArchived": "状态：已归档",
+    "statusCorrupted": "状态：扇区损坏",
+    "img004Title": "IMG_004.JPG",
+    "img004Meta": "1999-10-14 03:12 · Level 0 · 38 KB",
+    "img004Note": "荧光灯持续发出约 60Hz 的低频嗡鸣。拐角木桌上摆着一只白瓷罐，上一次检查时它似乎还在楼梯旁边。",
+    "img003Title": "IMG_003.JPG",
+    "img003Meta": "1999-09-28 22:47 · Level 0 · -- KB",
+    "img003Error": "[ 文件已损坏 / 扇区丢失 ]",
+    "img003Note": "校验和不一致。仅恢复出墙纸的淡黄色像素与一小段潮湿地毯纹理。",
+    "img002Title": "IMG_002.JPG",
+    "img002Meta": "1999-08-11 04:05 · Level ? · -- KB",
+    "img002Error": "[ 信号中断 / 拒绝访问 ]",
+    "img002Note": "拍摄者表示自己只沿直线走了十分钟，但回放画面里出现了三段完全相同的转角。",
+    "img001Title": "IMG_001.JPG",
+    "img001Meta": "1999-06-03 00:00 · Level 0 · 0 KB",
+    "img001Error": "[ 文件为空 / 索引缺失 ]",
+    "img001Note": "最早的记录已被服务器覆写。若你在相册中看见自己的背影，请立即关闭浏览器。"
+  },
+  "guestbook": {
+    "heading": "访客留言 · GUESTBOOK",
+    "intro": "仅限持邀请函的访客登记。留言将按进入顺序保留在本机存档中。",
+    "entry1Author": "访客 #000003",
+    "entry1Date": "1999-06-19 21:08",
+    "entry1Body": "这里的灯好像从来不会关，而且地毯一直是湿的。有人知道出口在哪个方向吗？",
+    "entry2Author": "访客 #000017",
+    "entry2Date": "1999-08-04 02:33",
+    "entry2Body": "别听墙里面敲击的声音。我数过，每隔四十七秒就会响三次。",
+    "entry3Author": "访客 #000029",
+    "entry3Date": "1999-10-14 03:15",
+    "entry3Body": "我在拐角看到那张木桌和白瓷罐了。罐子是空的，但摸起来还是温的。",
+    "entry4Author": "访客 #000040",
+    "entry4Date": "1999-12-19 22:41",
+    "entry4Body": "请问这个页面怎么退出登录？我点了好几次后退，地址还是 /~guest/ 。",
+    "formTitle": "签署留言簿",
+    "nameLabel": "昵称：",
+    "namePlaceholder": "访客 #000041",
+    "messageLabel": "留言内容：",
+    "messagePlaceholder": "写下你目前的位置或所见...",
+    "submitButton": "提交留言",
+    "emptyError": "请输入留言内容后再提交。",
+    "submitSuccess": "✓ 留言已写入访客簿（编号 #000041）。",
+    "defaultVisitorName": "访客 #000041"
+  },
+  "console": {
+    "boot": "[transit.archive] HTTP 200 OK — Level 0 invitation active for visitor #000041."
+  }
+}

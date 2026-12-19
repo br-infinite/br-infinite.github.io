@@ -1,0 +1,135 @@
+<!-- transit.archive // ~guest // 1999 -->
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="欢迎来到后室。此邀请仅供当前访客使用。">
+  <title>The Backrooms - 欢迎来到后室 (1999)</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-banner">
+    <div class="banner-inner">
+      <div class="lang-bar" role="group" data-i18n-aria="lang.groupLabel" aria-label="语言切换">
+        <span class="lang-bracket" aria-hidden="true">[</span>
+        <button type="button" class="lang-btn" data-lang="zh-Hans" data-i18n="lang.zhHans" aria-pressed="false">简</button>
+        <span class="lang-sep" aria-hidden="true">|</span>
+        <button type="button" class="lang-btn" data-lang="zh-Hant" data-i18n="lang.zhHant" aria-pressed="false">繁</button>
+        <span class="lang-sep" aria-hidden="true">|</span>
+        <button type="button" class="lang-btn" data-lang="en" data-i18n="lang.en" aria-pressed="false">EN</button>
+        <span class="lang-bracket" aria-hidden="true">]</span>
+      </div>
+
+      <h1 class="banner-title">
+        <span class="star-glyph" aria-hidden="true">&#10022;</span>
+        <span data-i18n="banner.title">The Backrooms</span>
+        <span class="star-glyph" aria-hidden="true">&#10022;</span>
+      </h1>
+      <p class="banner-sub" data-i18n="banner.subtitle">W E L C O M E  •  1 9 9 9</p>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <nav class="retro-nav" data-i18n-aria="nav.label" aria-label="站点导航">
+      <a href="#home" class="nav-link" data-view="home" data-i18n="nav.home">本站首页</a>
+      <span class="nav-sep" aria-hidden="true">|</span>
+      <a href="#album" class="nav-link" data-view="album" data-i18n="nav.album">走廊相册</a>
+      <span class="nav-sep" aria-hidden="true">|</span>
+      <a href="#guestbook" class="nav-link" data-view="guestbook" data-i18n="nav.guestbook">访客留言</a>
+    </nav>
+
+    <section id="view-home" class="view-section" aria-labelledby="home-headline">
+      <figure class="photo-frame">
+        <div class="photo-frame-inner">
+          <img
+            src="./assets/img_004.jpg"
+            width="422"
+            height="206"
+            class="level-photo"
+            data-i18n-alt="home.photoAlt"
+            alt="Level 0 黄色潮湿走廊、木桌与白瓷罐"
+          >
+          <figcaption class="photo-caption" data-i18n="home.photoCaption">[  LEVEL 0   /   IMG_004.JPG  ]</figcaption>
+        </div>
+      </figure>
+
+      <h2 id="home-headline" class="home-headline">
+        <span data-i18n="home.headlineLine1">想逃离现实生活的</span>
+        <br>
+        <span data-i18n="home.headlineLine2">喧嚣吗？</span>
+      </h2>
+
+      <p class="home-cta" data-i18n="home.cta">快来加入后室吧！</p>
+
+      <div class="apply-wrap">
+        <button type="button" id="apply-btn" class="win95-btn">申请加入后室</button>
+        <p id="applied-note" class="applied-note" hidden data-i18n="home.appliedNote"></p>
+      </div>
+
+      <hr class="retro-hr">
+
+      <div class="counter-row">
+        <span class="counter-label" data-i18n="home.counterPrefix">您是本站第</span>
+        <span id="visitor-counter" class="visitor-counter" aria-live="polite">000041</span>
+        <span id="counter-suffix" class="counter-label" data-i18n="home.counterSuffix">位访客</span>
+      </div>
+
+      <p class="disclaimer" data-i18n="home.disclaimer">此邀请仅供当前访客使用。</p>
+
+      <p class="badge-row">
+        <span class="badge-star" aria-hidden="true">&#9733;</span>
+        <span class="badge-text" data-i18n="home.badge">BEST VIEWED AT 800 × 600</span>
+        <span class="badge-star" aria-hidden="true">&#9733;</span>
+      </p>
+    </section>
+
+    <section id="view-album" class="view-section" hidden>
+      <h2 class="section-heading" data-i18n="album.heading">走廊相册 · ARCHIVE</h2>
+      <p class="section-intro" data-i18n="album.intro"></p>
+      <div id="album-list" class="album-list"></div>
+    </section>
+
+    <section id="view-guestbook" class="view-section" hidden>
+      <h2 class="section-heading" data-i18n="guestbook.heading">访客留言 · GUESTBOOK</h2>
+      <p class="section-intro" data-i18n="guestbook.intro"></p>
+
+      <div id="guestbook-entries" class="guestbook-entries"></div>
+
+      <form id="guestbook-form" class="guestbook-form" novalidate>
+        <h3 class="form-title" data-i18n="guestbook.formTitle">签署留言簿</h3>
+        <div class="form-row">
+          <label for="gb-name" data-i18n="guestbook.nameLabel">昵称：</label>
+          <input
+            type="text"
+            id="gb-name"
+            name="name"
+            maxlength="32"
+            autocomplete="off"
+            data-i18n-placeholder="guestbook.namePlaceholder"
+            placeholder="访客 #000041"
+          >
+        </div>
+        <div class="form-row">
+          <label for="gb-message" data-i18n="guestbook.messageLabel">留言内容：</label>
+          <textarea
+            id="gb-message"
+            name="message"
+            rows="3"
+            maxlength="300"
+            data-i18n-placeholder="guestbook.messagePlaceholder"
+            placeholder="写下你目前的位置或所见..."
+          ></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="win95-btn win95-btn-sm" data-i18n="guestbook.submitButton">提交留言</button>
+          <span id="gb-feedback" class="gb-feedback" role="status" aria-live="polite"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="./i18n/i18n.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
